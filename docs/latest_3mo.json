@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Latest UK IT job market snapshot for a curated set of technology skills. Data sourced from IT Jobs Watch (itjobswatch.co.uk), which aggregates permanent job listings across the UK. Scraped weekly via GitHub Actions.",
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "data_source": "IT Jobs Watch (itjobswatch.co.uk)",
     "market": "United Kingdom — permanent roles only",
     "period": "3mo",
@@ -32,47 +32,47 @@
         "skill": "Python",
         "demand_rank": 24,
         "demand_rank_yoy_change": null,
-        "live_jobs": 10345,
-        "total_postings": 3314,
-        "market_share_pct": 5.0,
-        "median_salary_gbp": 71746,
-        "median_salary_yoy_change_pct": 6.28
+        "live_jobs": 9824,
+        "total_postings": 3324,
+        "market_share_pct": 5.02,
+        "median_salary_gbp": 72000,
+        "median_salary_yoy_change_pct": 4.34
       },
       {
         "skill": "SQL",
         "demand_rank": 30,
         "demand_rank_yoy_change": null,
-        "live_jobs": 6254,
-        "total_postings": 2842,
-        "market_share_pct": 4.29,
+        "live_jobs": 5900,
+        "total_postings": 2821,
+        "market_share_pct": 4.26,
         "median_salary_gbp": 62500,
         "median_salary_yoy_change_pct": 13.63
       },
       {
         "skill": "Java",
-        "demand_rank": 53,
+        "demand_rank": 52,
         "demand_rank_yoy_change": null,
-        "live_jobs": 3100,
-        "total_postings": 1895,
-        "market_share_pct": 2.86,
+        "live_jobs": 2921,
+        "total_postings": 1905,
+        "market_share_pct": 2.88,
         "median_salary_gbp": 75000,
         "median_salary_yoy_change_pct": null
       },
       {
         "skill": "JavaScript",
-        "demand_rank": 129,
+        "demand_rank": 131,
         "demand_rank_yoy_change": null,
-        "live_jobs": 1873,
-        "total_postings": 908,
+        "live_jobs": 1753,
+        "total_postings": 907,
         "market_share_pct": 1.37,
-        "median_salary_gbp": 61000,
-        "median_salary_yoy_change_pct": 6.08
+        "median_salary_gbp": 62435,
+        "median_salary_yoy_change_pct": 8.58
       },
       {
         "skill": "R",
-        "demand_rank": 466,
+        "demand_rank": 472,
         "demand_rank_yoy_change": null,
-        "live_jobs": 519,
+        "live_jobs": 493,
         "total_postings": 156,
         "market_share_pct": 0.24,
         "median_salary_gbp": 90000,
@@ -84,41 +84,41 @@
         "skill": "Azure",
         "demand_rank": 11,
         "demand_rank_yoy_change": null,
-        "live_jobs": 8970,
-        "total_postings": 4602,
-        "market_share_pct": 6.94,
-        "median_salary_gbp": 67500,
-        "median_salary_yoy_change_pct": 8.0
+        "live_jobs": 8999,
+        "total_postings": 4607,
+        "market_share_pct": 6.95,
+        "median_salary_gbp": 70000,
+        "median_salary_yoy_change_pct": 12.0
       },
       {
         "skill": "AWS",
         "demand_rank": 27,
         "demand_rank_yoy_change": null,
-        "live_jobs": 7662,
-        "total_postings": 3155,
+        "live_jobs": 7420,
+        "total_postings": 3157,
         "market_share_pct": 4.76,
         "median_salary_gbp": 75000,
         "median_salary_yoy_change_pct": 3.44
       },
       {
         "skill": "Databricks",
-        "demand_rank": 226,
+        "demand_rank": 234,
         "demand_rank_yoy_change": null,
-        "live_jobs": 1580,
-        "total_postings": 537,
+        "live_jobs": 1534,
+        "total_postings": 535,
         "market_share_pct": 0.81,
         "median_salary_gbp": 75000,
-        "median_salary_yoy_change_pct": -10.17
+        "median_salary_yoy_change_pct": -9.63
       },
       {
         "skill": "Snowflake",
-        "demand_rank": 360,
+        "demand_rank": 362,
         "demand_rank_yoy_change": null,
-        "live_jobs": 893,
-        "total_postings": 284,
+        "live_jobs": 891,
+        "total_postings": 286,
         "market_share_pct": 0.43,
         "median_salary_gbp": 85000,
-        "median_salary_yoy_change_pct": 6.25
+        "median_salary_yoy_change_pct": 7.93
       }
     ],
     "Domain": [
@@ -126,38 +126,38 @@
         "skill": "AI",
         "demand_rank": 6,
         "demand_rank_yoy_change": null,
-        "live_jobs": 21253,
-        "total_postings": 6075,
-        "market_share_pct": 9.16,
+        "live_jobs": 20675,
+        "total_postings": 6062,
+        "market_share_pct": 9.15,
         "median_salary_gbp": 75000,
-        "median_salary_yoy_change_pct": 4.89
+        "median_salary_yoy_change_pct": 3.85
       },
       {
         "skill": "Software Engineering",
         "demand_rank": 7,
         "demand_rank_yoy_change": null,
-        "live_jobs": 8600,
-        "total_postings": 5952,
-        "market_share_pct": 8.97,
+        "live_jobs": 8304,
+        "total_postings": 5994,
+        "market_share_pct": 9.05,
         "median_salary_gbp": 70000,
         "median_salary_yoy_change_pct": null
       },
       {
         "skill": "Cybersecurity",
-        "demand_rank": 16,
+        "demand_rank": 14,
         "demand_rank_yoy_change": null,
-        "live_jobs": 6182,
-        "total_postings": 4197,
-        "market_share_pct": 6.33,
-        "median_salary_gbp": 63522,
-        "median_salary_yoy_change_pct": 41.16
+        "live_jobs": 6052,
+        "total_postings": 4230,
+        "market_share_pct": 6.38,
+        "median_salary_gbp": 64658,
+        "median_salary_yoy_change_pct": 42.1
       },
       {
         "skill": "Data Science",
-        "demand_rank": 130,
+        "demand_rank": 135,
         "demand_rank_yoy_change": null,
-        "live_jobs": 3599,
-        "total_postings": 898,
+        "live_jobs": 3390,
+        "total_postings": 897,
         "market_share_pct": 1.35,
         "median_salary_gbp": 80000,
         "median_salary_yoy_change_pct": 14.28
