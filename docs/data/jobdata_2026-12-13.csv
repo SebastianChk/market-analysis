@@ -1,0 +1,27 @@
+description,rank,rank_yoy_change,median_salary,median_salary_yoy_change,live_jobs,historical_vacancies_absolute,historical_vacancies_relative,period,date_scraped,source_url,page
+AI,6,Down 3 places-3,"£75,000",+7.14%,"11,409","6,094",9.52%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+Software Engineering,7,Up 28 places+28,"£70,000",-,"4,972","6,041",9.44%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+Azure,11,Up 2 places+2,"£70,000",+12.00%,"5,347","4,657",7.28%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+Cybersecurity,13,Down 9 places-9,"£65,000",+44.44%,"3,909","4,302",6.72%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+Python,23,Up 4 places+4,"£72,500",+7.40%,"5,843","3,427",5.36%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+AWS,24,Up 7 places+7,"£75,000",+5.63%,"4,474","3,172",4.96%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+SQL,30,Down 2 places-2,"£62,978",+12.46%,"3,678","2,763",4.32%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3,1
+Java,50,Up 24 places+24,"£75,000",-,"1,643","1,906",2.98%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3&page=2,2
+Data Science,131,Up 48 places+48,"£80,000",+14.28%,"1,777",882,1.38%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3&page=3,3
+JavaScript,140,Down 80 places-80,"£65,000",+14.28%,"1,144",851,1.33%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3&page=3,3
+Databricks,217,Up 24 places+24,"£75,000",-9.09%,776,546,0.85%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3&page=5,5
+Snowflake,339,Down 80 places-80,"£85,000",+6.25%,491,296,0.46%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3&page=9,9
+R,457,Down 138 places-138,"£87,500",+186.88%,260,157,0.25%,3mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=3&page=14,14
+AI,6,Down 2 places-2,"£75,000",+5.63%,"11,409","11,375",9.23%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+Software Engineering,8,Up 32 places+32,"£72,000",-4.00%,"4,972","10,830",8.79%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+Azure,11,Down 4 places-4,"£65,000",+8.33%,"5,347","9,594",7.79%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+Cybersecurity,18,Down 10 places-10,"£62,500",+25.00%,"3,909","7,402",6.01%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+AWS,23,Up 5 places+5,"£73,000",+0.68%,"4,474","6,771",5.50%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+Python,25,Down 3 places-3,"£72,500",+3.57%,"5,843","6,462",5.25%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+SQL,32,Down 11 places-11,"£60,000",+9.09%,"3,678","5,749",4.67%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6,1
+Java,53,Up 22 places+22,"£72,500",-6.45%,"1,643","3,402",2.76%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6&page=2,2
+JavaScript,103,Down 40 places-40,"£60,000",-,"1,144","2,189",1.78%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6&page=3,3
+Data Science,127,Up 29 places+29,"£80,000",+10.34%,"1,777","1,778",1.44%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6&page=3,3
+Databricks,231,Down 2 places-2,"£80,000",-,776,"1,015",0.82%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6&page=5,5
+Snowflake,378,Down 89 places-89,"£90,000",+12.50%,491,557,0.45%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6&page=9,9
+R,563,Down 164 places-164,"£71,250",+133.60%,260,274,0.22%,6mo,2026-12-13,https://www.itjobswatch.co.uk/default.aspx?q=&l=&ll=&id=0&e=5&sortby=&orderby=&p=6&page=15,15
